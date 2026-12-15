@@ -184,7 +184,7 @@ body.menu-open .mobile-menu a{transform:none; opacity:1}
 .hero-eyebrow{display:flex; align-items:center; gap:16px; margin-bottom:clamp(18px,2.6vw,30px)}
 .hero-eyebrow .rule{width:clamp(30px,7vw,86px); height:1px; background:linear-gradient(90deg,var(--gold),transparent)}
 .hero-eyebrow span{font-size:10.5px; letter-spacing:.36em; color:var(--gold); text-transform:uppercase; font-weight:600}
-.hero h1{font-size:clamp(44px,7.3vw,102px); line-height:1.07; letter-spacing:-.035em; font-weight:400}
+.hero h1{font-size:clamp(44px,7.3vw,102px); line-height:1.14; letter-spacing:-.035em; font-weight:400}
 .hero h1 .line{display:block; overflow:hidden; padding-bottom:.04em}
 .hero h1 .word{display:inline-block; transform:translate3d(0,110%,0); animation:rise 1.15s var(--ease-out) forwards}
 .hero h1 .line:nth-child(1) .word{animation-delay:.18s}
@@ -192,14 +192,14 @@ body.menu-open .mobile-menu a{transform:none; opacity:1}
 .hero h1 .line:nth-child(3) .word{animation-delay:.46s}
 .hero h1 em{font-style:normal; color:var(--gold-2); position:relative}
 .hero h1 em::after{
-  content:""; position:absolute; left:2%; right:2%; bottom:.1em; height:1px;
-  background:linear-gradient(90deg,var(--gold),transparent); opacity:.55; transform:scaleX(0); transform-origin:left;
+  content:""; position:absolute; left:2%; right:2%; bottom:-2px; height:1px;
+  background:linear-gradient(90deg,var(--gold),transparent); opacity:.5; transform:scaleX(0); transform-origin:left;
   animation:swipe 1.3s var(--ease-out) .95s forwards;
 }
 @keyframes rise{to{transform:none}}
 @keyframes swipe{to{transform:scaleX(1)}}
 .hero-sub{
-  margin:clamp(20px,2.6vw,30px) 0 0; max-width:52ch; color:var(--paper-2); opacity:.9;
+  margin:clamp(36px,4.4vw,60px) 0 0; max-width:52ch; color:var(--paper-2); opacity:.9;
   font-size:clamp(14px,1.2vw,16.5px); line-height:1.9;
   animation:fadeUp 1s var(--ease-out) .7s both;
 }
@@ -216,17 +216,6 @@ body.menu-open .mobile-menu a{transform:none; opacity:1}
 .hstat b{font-family:var(--serif); font-size:clamp(20px,2.5vw,29px); font-weight:400; color:var(--paper); letter-spacing:-.01em; line-height:1.1; font-variant-numeric:tabular-nums}
 .hstat b i{font-style:normal; color:var(--gold-2)}
 .hstat span{font-size:10.5px; letter-spacing:.16em; color:var(--muted); text-transform:uppercase}
-.hero-side{
-  position:absolute; right:clamp(10px,2.4vw,30px); top:50%; transform:translateY(-50%);
-  writing-mode:vertical-rl; font-family:var(--serif); font-size:12px; letter-spacing:.55em;
-  color:rgba(244,237,224,.42); z-index:2; pointer-events:none;
-}
-.hero-scroll{
-  position:absolute; left:50%; bottom:18px; transform:translateX(-50%); z-index:2;
-  display:flex; flex-direction:column; align-items:center; gap:8px; color:var(--muted);
-  font-size:9.5px; letter-spacing:.3em; text-transform:uppercase;
-}
-.hero-scroll::after{content:""; width:1px; height:44px; background:linear-gradient(var(--gold),transparent); animation:drop 2.2s var(--ease) infinite}
 @keyframes drop{0%{transform:scaleY(0); transform-origin:top} 55%{transform:scaleY(1); transform-origin:top} 56%{transform-origin:bottom} 100%{transform:scaleY(0); transform-origin:bottom}}
 
 /* ============ MARQUEE ============ */
@@ -565,8 +554,7 @@ table.pnl-table td .pct{font-size:10.5px; color:var(--muted-2); margin-left:7px;
   .nav-burger{display:block}
   .manifesto-grid,.system,.contact-grid,.pnl-grid,.menu-body{grid-template-columns:1fr}
   .fourway-grid{grid-template-columns:1fr 1fr}
-  .hero-side{display:none}
-  .footer{ padding-bottom:calc(104px + env(safe-area-inset-bottom)) }
+    .footer{ padding-bottom:calc(104px + env(safe-area-inset-bottom)) }
 }
 @media (max-width:640px){
   body{font-size:15px}
@@ -577,8 +565,7 @@ table.pnl-table td .pct{font-size:10.5px; color:var(--muted-2); margin-left:7px;
   .hero-stats{grid-template-columns:1fr 1fr; gap:18px 12px; margin-top:32px; padding-top:20px}
   .hstat b{font-size:21px}
   .hstat span{font-size:9.5px}
-  .hero-scroll{display:none}
-  .hero-actions .btn{height:50px; padding:0 20px; font-size:13px; flex:1; min-width:150px}
+    .hero-actions .btn{height:50px; padding:0 20px; font-size:13px; flex:1; min-width:150px}
   .sec-title{font-size:clamp(25px,7.4vw,34px)}
   .promise{grid-template-columns:1fr}
   .cost-grid{grid-template-columns:1fr 1fr}
@@ -657,7 +644,6 @@ table.pnl-table td .pct{font-size:10.5px; color:var(--muted-2); margin-left:7px;
 <!-- HERO -->
 <section class="hero">
   <div class="hero-media" id="heroMedia" aria-hidden="true"></div>
-  <div class="hero-side" aria-hidden="true">月下酒幕 · 달빛 아래 한 잔</div>
   <div class="wrap hero-inner">
     <div class="hero-eyebrow">
       <span>Premium Korean Jumak Franchise</span>
@@ -684,7 +670,6 @@ table.pnl-table td .pct{font-size:10.5px; color:var(--muted-2); margin-left:7px;
       <div class="hstat"><b><i>26</i>개</b><span>전국 가맹점</span></div>
     </div>
   </div>
-  <div class="hero-scroll" aria-hidden="true">Scroll</div>
 </section>
 
 <!-- MARQUEE -->
